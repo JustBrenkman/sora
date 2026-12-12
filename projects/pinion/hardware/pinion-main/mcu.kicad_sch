@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "cb1f1eb3-edf0-49dd-a485-8a315a672b55")
-	(paper "A3")
+	(paper "A2")
 	(lib_symbols
 		(symbol "Connector:TestPoint"
 			(pin_numbers
@@ -4409,6 +4409,260 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+				(power global)
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "#FLG"
+					(at 0 1.905 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "PWR_FLAG"
+					(at 0 3.81 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Special symbol for telling ERC where power comes from"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "flag power"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "PWR_FLAG_0_0"
+					(pin power_out line
+						(at 0 0 90)
+						(length 0)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(symbol "PWR_FLAG_0_1"
+					(polyline
+						(pts
+							(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "power:VCC"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VCC"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VCC\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VCC_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VCC_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 309.88 204.47)
@@ -6424,6 +6678,28 @@
 		)
 		(uuid "0b229419-f08f-413a-b15d-cf947093a8bd")
 	)
+	(hierarchical_label "FMU_I2C2_SDA_GPS2"
+		(shape bidirectional)
+		(at 44.45 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "100c07db-ed59-457f-bb33-52a19ccf537d")
+	)
+	(hierarchical_label "FMU_I2C4_SCL"
+		(shape bidirectional)
+		(at 21.59 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "166e32ba-2128-4803-9d51-6c99d13dc000")
+	)
 	(hierarchical_label "FMU_I2C2_SCL_GPS2"
 		(shape bidirectional)
 		(at 228.6 147.32 0)
@@ -6434,6 +6710,17 @@
 			(justify left)
 		)
 		(uuid "3255e662-3d0d-481e-9cda-c8fa81a69c87")
+	)
+	(hierarchical_label "FMU_I2C1_SDA_GPS1"
+		(shape bidirectional)
+		(at 49.53 189.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "406cc00b-0407-4f9e-86f0-247f4c48aa67")
 	)
 	(hierarchical_label "FMU_I2C2_SDA_GPS2"
 		(shape bidirectional)
@@ -6446,6 +6733,72 @@
 		)
 		(uuid "493f8bc3-c190-4ea3-994e-4f0b39ef0ee5")
 	)
+	(hierarchical_label "IO_VDD_3V3_SPEKTRUM_EN"
+		(shape input)
+		(at 20.32 245.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5b5f2743-3dc7-471e-ad19-df9bbaf444d4")
+	)
+	(hierarchical_label "IO_SAFETY_SWITCH"
+		(shape output)
+		(at 49.53 191.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "773fc5bf-ce63-4b39-b6be-29ad98c2c65e")
+	)
+	(hierarchical_label "FMU_I2C2_SCL_GPS2"
+		(shape bidirectional)
+		(at 44.45 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a2fb66c0-ddf6-4e9c-ac7e-8c3aa0f0c580")
+	)
+	(hierarchical_label "FMU_I2C1_SCL_GPS1"
+		(shape bidirectional)
+		(at 49.53 186.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a7125a86-ade3-48f2-b4d0-519611e634f6")
+	)
+	(hierarchical_label "FMU_I2C4_SDA"
+		(shape bidirectional)
+		(at 21.59 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b54f151c-deb4-4d24-a3f0-1e1432491c2d")
+	)
+	(hierarchical_label "FMU_I2C2_SCL_GPS2"
+		(shape bidirectional)
+		(at 44.45 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d11bade6-0786-4601-820b-b5277eac3a53")
+	)
 	(hierarchical_label "FMU_I2C4_SDA"
 		(shape bidirectional)
 		(at 172.72 177.8 180)
@@ -6456,6 +6809,28 @@
 			(justify right)
 		)
 		(uuid "dc83b76a-5e03-4d07-89f7-5e2901014757")
+	)
+	(hierarchical_label "N_IO_LED_SAFETY"
+		(shape input)
+		(at 49.53 194.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e1546c72-e5e6-4014-8307-534cde9d47d4")
+	)
+	(hierarchical_label "FMU_I2C2_SDA_GPS2"
+		(shape bidirectional)
+		(at 44.45 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e4b0a120-fe67-49c8-81fa-b1264e621f0d")
 	)
 	(hierarchical_label "FMU_I2C1_SDA_GPS1"
 		(shape bidirectional)
@@ -11333,5 +11708,2500 @@
 				)
 			)
 		)
+	)
+	(label "FMU_SWCLK"
+		(at 223.52 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1bf7c1fe-e24a-4ace-909a-a6938549867d")
+	)
+	(label "FMU_SWDIO"
+		(at 223.52 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c6946687-4f8d-4746-b0ae-a54a04fe416c")
+	)
+	(label "FMU_OSC_IN"
+		(at 177.8 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8f41fe82-fdec-4aba-9bca-4cea417884ac")
+	)
+	(label "FMU_OSC_OUT"
+		(at 177.8 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "88d5a037-acde-46c7-a3b3-7c501393c87d")
+	)
+	(label "FMU_BOOT0"
+		(at 177.8 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0e71fb23-8aaf-486d-8122-c2bd4f511e3b")
+	)
+	(label "FMU_VCAP1"
+		(at 177.8 187.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "11b4c0d5-9b28-40ac-83b4-b865362df6f3")
+	)
+	(label "FMU_VCAP2"
+		(at 177.8 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e0f0cd3d-152e-4c73-b501-a8c4a8a3081e")
+	)
+	(label "N_FMU_LED_BLUE"
+		(at 177.8 172.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a1d212d8-3d44-4a91-b4ab-3153ef9fb5db")
+	)
+	(label "N_FMU_LED_RED"
+		(at 177.8 170.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ae24254e-e59e-4737-b480-7150c4b1c17f")
+	)
+	(no_connect
+		(at 223.52 200.66)
+		(uuid "6c725170-b742-4a35-9b87-ed903f1bbb63")
+	)
+	(no_connect
+		(at 223.52 132.08)
+		(uuid "8d8a537a-b8c9-4973-814d-4332cd7bd0f6")
+	)
+	(no_connect
+		(at 223.52 129.54)
+		(uuid "499edc15-407c-4d7f-ac2f-1b6fa0b71d54")
+	)
+	(no_connect
+		(at 177.8 160.02)
+		(uuid "b0534b4d-571c-4df6-a7db-bd55422a6a5e")
+	)
+	(no_connect
+		(at 177.8 114.3)
+		(uuid "0289f032-48fb-4a6f-b2c3-5e358d5282b7")
+	)
+	(no_connect
+		(at 177.8 162.56)
+		(uuid "e87fa995-acde-4d20-8b76-922d8ef36898")
+	)
+	(no_connect
+		(at 223.52 160.02)
+		(uuid "4b544f46-347c-4b6a-b9a1-a52fd40bf881")
+	)
+	(no_connect
+		(at 223.52 157.48)
+		(uuid "16258359-3b01-48f9-a632-e84c44419855")
+	)
+	(wire
+		(pts
+			(xy 44.45 104.14) (xy 46.99 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6caebf66-785d-4232-b970-6271e607106d")
+	)
+	(hierarchical_label "FMU_I2C2_SDA_GPS2"
+		(shape bidirectional)
+		(at 46.99 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "79693a82-2de9-4c19-8f37-f0f423eb1606")
+	)
+	(wire
+		(pts
+			(xy 21.59 46.99) (xy 19.05 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a301cd91-254d-4c03-ad30-9686c33438d5")
+	)
+	(hierarchical_label "FMU_I2C4_SCL"
+		(shape bidirectional)
+		(at 19.05 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ba637251-419f-4c33-b352-17ffcbc8af0f")
+	)
+	(wire
+		(pts
+			(xy 49.53 189.23) (xy 52.07 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9c24248-a9cd-4377-87fa-fce794b74d35")
+	)
+	(hierarchical_label "FMU_I2C1_SDA_GPS1"
+		(shape bidirectional)
+		(at 52.07 189.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5485cd9c-5d51-42e3-b755-77266c2cc22b")
+	)
+	(wire
+		(pts
+			(xy 20.32 245.11) (xy 17.78 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12ad421e-09af-45cf-aca2-cd318674475c")
+	)
+	(hierarchical_label "IO_VDD_3V3_SPEKTRUM_EN"
+		(shape output)
+		(at 17.78 245.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "756edb30-92d2-4fbe-8f1c-1fd8d46a8482")
+	)
+	(wire
+		(pts
+			(xy 49.53 191.77) (xy 52.07 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa9b50f3-4cc3-45d3-99b1-3d1e6ea90e27")
+	)
+	(hierarchical_label "IO_SAFETY_SWITCH"
+		(shape input)
+		(at 52.07 191.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cb313d02-dab1-4341-9b6a-38e2be95e9e9")
+	)
+	(wire
+		(pts
+			(xy 44.45 101.6) (xy 46.99 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76dce0f5-0f73-4487-b424-6d1d80b83d93")
+	)
+	(hierarchical_label "FMU_I2C2_SCL_GPS2"
+		(shape bidirectional)
+		(at 46.99 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7b2f906d-30c6-4fae-9719-964c9a386463")
+	)
+	(wire
+		(pts
+			(xy 49.53 186.69) (xy 52.07 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4529d4d5-14b2-49e0-8033-40bb3d1a6422")
+	)
+	(hierarchical_label "FMU_I2C1_SCL_GPS1"
+		(shape bidirectional)
+		(at 52.07 186.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a6f37423-f421-4bc8-a1aa-4884baa7a5ed")
+	)
+	(wire
+		(pts
+			(xy 21.59 49.53) (xy 19.05 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "226fd94c-8196-4a36-bca2-27cdafe8ad12")
+	)
+	(hierarchical_label "FMU_I2C4_SDA"
+		(shape bidirectional)
+		(at 19.05 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3252e5ae-44c0-4543-952d-92c93642f2f4")
+	)
+	(wire
+		(pts
+			(xy 44.45 71.12) (xy 46.99 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f78ec9e5-3164-48e7-9dad-a2d60aefb595")
+	)
+	(hierarchical_label "FMU_I2C2_SCL_GPS2"
+		(shape bidirectional)
+		(at 46.99 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6b4de5db-c88f-4855-92a9-e119a0709190")
+	)
+	(wire
+		(pts
+			(xy 49.53 194.31) (xy 52.07 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c57f3f0-34b0-435b-ab5c-c9addab8a34f")
+	)
+	(hierarchical_label "N_IO_LED_SAFETY"
+		(shape output)
+		(at 52.07 194.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bcb865a3-4b59-49b9-8b52-fe39d8abdf6b")
+	)
+	(wire
+		(pts
+			(xy 44.45 73.66) (xy 46.99 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "280fa9b5-646f-4368-b590-825045a0a0c5")
+	)
+	(hierarchical_label "FMU_I2C2_SDA_GPS2"
+		(shape bidirectional)
+		(at 46.99 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9c5558ed-6eae-4448-a72b-c0d9b8a57ac2")
+	)
+	(text "FMU_VBAT: tied to FMU_VDD_3V3 through R (0R) with 100 nF, as ST recommends when no backup cell is fitted.\nThe FMUv6C pinout has no LSE crystal (PC14/PC15 are chip selects), so a backup cell would only keep backup SRAM.\nJig test points TP15 to TP18 (1.5 mm): USART3 TX, USART3 RX, NRST, GND."
+		(exclude_from_sim no)
+		(at 20 250.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "73a61a18-f27a-465f-9b66-de7246ea8493")
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 29.21 274.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8ca8ad55-0612-448d-a111-127f4441334c")
+		(property "Reference" "R73"
+			(at 31.226 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0"
+			(at 31.226 275.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 29.21 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 29.21 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d55aaf8b-928f-434f-9984-bdf7a4a7ab94")
+		)
+		(pin "2"
+			(uuid "851ac416-3cf8-4646-a570-feb05abc0749")
+		)
+		(instances
+			(project "pinion-main"
+				(path "/6c7907f5-5439-4f54-a5a2-0a7e85489635/e3d61feb-6226-49e9-91f2-6966c39438aa/01fc15c7-167a-4d13-9841-bcca6cd2d303"
+					(reference "R73")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 29.21 295.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "237c3f43-4e31-4cbe-8b81-5a7eddfd79b4")
+		(property "Reference" "C63"
+			(at 28.81 294.302 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100n"
+			(at 29.61 294.302 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 29.21 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 29.21 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c123f87a-0351-48ac-975a-14e7dc1f5e1b")
+		)
+		(pin "2"
+			(uuid "38667679-556b-4c5f-bee6-48a5c4e33802")
+		)
+		(instances
+			(project "pinion-main"
+				(path "/6c7907f5-5439-4f54-a5a2-0a7e85489635/e3d61feb-6226-49e9-91f2-6966c39438aa/01fc15c7-167a-4d13-9841-bcca6cd2d303"
+					(reference "C63")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 39.37 293.37 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "8e7707a4-807b-453b-a13b-eca5afe120a0")
+		(property "Reference" "#FLG8"
+			(at 41.91 292.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 41.91 294.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 39.37 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 39.37 293.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b4455463-70a1-43ec-84d5-49ec4c5341ed")
+		)
+		(instances
+			(project "pinion-main"
+				(path "/6c7907f5-5439-4f54-a5a2-0a7e85489635/e3d61feb-6226-49e9-91f2-6966c39438aa/01fc15c7-167a-4d13-9841-bcca6cd2d303"
+					(reference "#FLG8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 46.99 266.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b233df11-74f9-4676-9549-6bb014347a75")
+		(property "Reference" "TP15"
+			(at 48.752 265.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 48.752 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 46.99 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 46.99 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d077d70c-917b-4dcf-9a71-96638e76537a")
+		)
+		(instances
+			(project "pinion-main"
+				(path "/6c7907f5-5439-4f54-a5a2-0a7e85489635/e3d61feb-6226-49e9-91f2-6966c39438aa/01fc15c7-167a-4d13-9841-bcca6cd2d303"
+					(reference "TP15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 69.85 266.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b76748fc-f97e-4122-acbd-642dc710cae5")
+		(property "Reference" "TP16"
+			(at 71.612 265.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 71.612 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 69.85 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 69.85 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1d38ae6-17e4-4066-9a69-cf4fd1793d2d")
+		)
+		(instances
+			(project "pinion-main"
+				(path "/6c7907f5-5439-4f54-a5a2-0a7e85489635/e3d61feb-6226-49e9-91f2-6966c39438aa/01fc15c7-167a-4d13-9841-bcca6cd2d303"
+					(reference "TP16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 92.71 266.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "08b9c964-875f-4e81-9e67-c4fafad1ca65")
+		(property "Reference" "TP17"
+			(at 94.472 265.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 94.472 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 92.71 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 92.71 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1aa45e89-9ee4-4ed1-98b5-82d79cf643a0")
+		)
+		(instances
+			(project "pinion-main"
+				(path "/6c7907f5-5439-4f54-a5a2-0a7e85489635/e3d61feb-6226-49e9-91f2-6966c39438aa/01fc15c7-167a-4d13-9841-bcca6cd2d303"
+					(reference "TP17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 115.57 266.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "878f43fb-198a-41cd-a47f-dd11ce24ca28")
+		(property "Reference" "TP18"
+			(at 117.332 265.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 117.332 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 115.57 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 115.57 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "63837526-334b-454e-bca6-914f5dd1c002")
+		)
+		(instances
+			(project "pinion-main"
+				(path "/6c7907f5-5439-4f54-a5a2-0a7e85489635/e3d61feb-6226-49e9-91f2-6966c39438aa/01fc15c7-167a-4d13-9841-bcca6cd2d303"
+					(reference "TP18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 29.21 271.78) (xy 29.21 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27bddba4-8068-4df7-b594-5096851db5d5")
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 29.21 269.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "61134d1c-4213-46b3-ba81-5f9ad8995647")
+		(property "Reference" "#PWR181"
+			(at 29.21 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "FMU_VDD_3V3"
+			(at 29.21 264.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 29.21 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "facc56f9-f88d-4a38-a0e9-a0aa464e3739")
+		)
+		(instances
+			(project "pinion-main"
+				(path "/6c7907f5-5439-4f54-a5a2-0a7e85489635/e3d61feb-6226-49e9-91f2-6966c39438aa/01fc15c7-167a-4d13-9841-bcca6cd2d303"
+					(reference "#PWR181")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 29.21 298.45) (xy 29.21 300.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "119e2d02-454a-4fa4-9759-8115b1931329")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 29.21 300.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "e65be034-ec1e-4818-ac6e-f02d4cf31c3c")
+		(property "Reference" "#PWR182"
+			(at 29.21 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 29.21 305.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 29.21 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c4dc0a3-e3c9-43c7-bf08-4289bb1b12f9")
+		)
+		(instances
+			(project "pinion-main"
+				(path "/6c7907f5-5439-4f54-a5a2-0a7e85489635/e3d61feb-6226-49e9-91f2-6966c39438aa/01fc15c7-167a-4d13-9841-bcca6cd2d303"
+					(reference "#PWR182")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 115.57 266.7) (xy 115.57 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc9c8438-5507-40b4-a2c2-70f834d449f7")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 115.57 271.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "bc662abf-f22a-4c99-895b-a1c1b63a8ef9")
+		(property "Reference" "#PWR183"
+			(at 115.57 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 115.57 276.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 115.57 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d606ffc8-de27-4ad0-b341-0beda164bf89")
+		)
+		(instances
+			(project "pinion-main"
+				(path "/6c7907f5-5439-4f54-a5a2-0a7e85489635/e3d61feb-6226-49e9-91f2-6966c39438aa/01fc15c7-167a-4d13-9841-bcca6cd2d303"
+					(reference "#PWR183")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 46.99 266.7) (xy 46.99 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba2d899f-f707-4a56-bfc0-d850d6f886e6")
+	)
+	(label "FMU_USART3_TX_DEBUG"
+		(at 46.99 269.24 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8370c3fa-92b5-4672-9cec-d4b667eb8740")
+	)
+	(wire
+		(pts
+			(xy 69.85 266.7) (xy 69.85 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b44cdfc-82a5-4d64-8b62-1bf1d0735815")
+	)
+	(label "FMU_USART3_RX_DEBUG"
+		(at 69.85 269.24 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "04e2599f-1b13-44a6-b9d2-e02974dd3f62")
+	)
+	(wire
+		(pts
+			(xy 92.71 266.7) (xy 92.71 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31be2660-7561-4d93-8b8d-62c061daf060")
+	)
+	(label "FMU_NRST"
+		(at 92.71 269.24 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "936b5988-92f3-4216-83e9-9b3c0578c15a")
+	)
+	(wire
+		(pts
+			(xy 223.52 198.12) (xy 226.06 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cdbceb7-bdc4-481e-9b32-0f9fc174326f")
+	)
+	(hierarchical_label "FMU_SPI1_CS3_ICM42688"
+		(shape output)
+		(at 226.06 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d5bbc3ea-1cda-4da9-a557-b916df506a03")
+	)
+	(wire
+		(pts
+			(xy 177.8 106.68) (xy 175.26 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c8905da-8d25-4d6b-986e-509a0b1e9d90")
+	)
+	(hierarchical_label "FMU_VDD_5V_PERIPH_EN"
+		(shape output)
+		(at 175.26 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ab2e7c52-f84d-495f-bee2-37a71295fa8b")
+	)
+	(wire
+		(pts
+			(xy 223.52 144.78) (xy 226.06 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "748c69af-03cd-431b-a45a-d7bcdf625e25")
+	)
+	(hierarchical_label "FMU_HEATER"
+		(shape output)
+		(at 226.06 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "65dec595-86e2-4857-9d14-39626f5c7f9d")
+	)
+	(wire
+		(pts
+			(xy 223.52 116.84) (xy 226.06 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77739743-503f-4888-8d6b-eee8ec865099")
+	)
+	(hierarchical_label "PWR1_VALID"
+		(shape input)
+		(at 226.06 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "242ed4ff-db79-4cf6-a085-8cba67d6f213")
+	)
+	(wire
+		(pts
+			(xy 223.52 203.2) (xy 226.06 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5da046a-ff98-45c1-94fb-ad4b206f9efc")
+	)
+	(hierarchical_label "FMU_SPI1_CS1_BMI270"
+		(shape output)
+		(at 226.06 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3c8e8ef4-9132-4a4b-97ea-d3d1e2ebe34d")
+	)
+	(wire
+		(pts
+			(xy 177.8 109.22) (xy 175.26 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0d9eee1-c574-4aa3-8d48-5ed22af4c91f")
+	)
+	(hierarchical_label "FMU_VDD_5V_PERIPH_FLT"
+		(shape input)
+		(at 175.26 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fbb75cbd-0fbe-49bf-870d-9836ff893503")
+	)
+	(wire
+		(pts
+			(xy 223.52 137.16) (xy 226.06 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d00f95ed-9e11-4f14-8ea7-7d94c4ede00d")
+	)
+	(hierarchical_label "FMU_USART1_TX_GPS1"
+		(shape output)
+		(at 226.06 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3e25a367-968e-41b1-a270-3522ed766147")
+	)
+	(wire
+		(pts
+			(xy 177.8 157.48) (xy 175.26 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "909f5089-6494-4271-81c0-fbc7f1537e3d")
+	)
+	(hierarchical_label "FMU_USART2_TX_TEL3"
+		(shape output)
+		(at 175.26 157.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0df5a7de-8069-4933-be90-59051894aa76")
+	)
+	(wire
+		(pts
+			(xy 177.8 149.86) (xy 175.26 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df9c33cc-b780-422d-9f88-fe02ddecf792")
+	)
+	(hierarchical_label "FMU_UART5_RX_SOC"
+		(shape input)
+		(at 175.26 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ae1228bc-4369-442c-ae28-f4fb468da04c")
+	)
+	(wire
+		(pts
+			(xy 223.52 193.04) (xy 226.06 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eefcab29-3fba-4a9f-a28e-a366e23e5a95")
+	)
+	(hierarchical_label "FMU_VDD_5V_HIPWR_FLT"
+		(shape input)
+		(at 226.06 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fa3fe781-b1c7-4dc2-898b-c3c4a275d3bf")
+	)
+	(wire
+		(pts
+			(xy 223.52 190.5) (xy 226.06 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a931e73c-75e3-4f6f-9aee-acd0c807c91e")
+	)
+	(hierarchical_label "FMU_VDD_5V_HIPWR_EN"
+		(shape output)
+		(at 226.06 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "11d28c07-b4eb-4fef-bd78-c346dbc871ae")
+	)
+	(wire
+		(pts
+			(xy 223.52 109.22) (xy 226.06 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ce0c99d-94c8-4717-8b20-a2adaa149b9c")
+	)
+	(hierarchical_label "FMU_USB_DP"
+		(shape bidirectional)
+		(at 226.06 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dad69e84-a517-433b-ab6d-1c1b8034bd88")
+	)
+	(wire
+		(pts
+			(xy 177.8 111.76) (xy 175.26 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35f559f2-470e-4682-9d71-8b6d8f1bea39")
+	)
+	(hierarchical_label "FMU_SPI1_DRDY1_BMI270"
+		(shape input)
+		(at 175.26 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8100d172-faa5-460e-b948-4f2f9b235951")
+	)
+	(wire
+		(pts
+			(xy 177.8 104.14) (xy 175.26 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eae58375-a133-4528-ad2e-30c5e32ce83f")
+	)
+	(hierarchical_label "FMU_UART8_TX_GPS2"
+		(shape output)
+		(at 175.26 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2a5ae111-0d1a-4241-82ea-feaa06bd4c19")
+	)
+	(wire
+		(pts
+			(xy 223.52 134.62) (xy 226.06 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44175b65-d897-4300-8d26-3243dbee8ae7")
+	)
+	(hierarchical_label "FMU_CAN2_RX"
+		(shape bidirectional)
+		(at 226.06 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "739f7fdb-bb66-42ac-81de-ad976a6d9cfb")
+	)
+	(wire
+		(pts
+			(xy 177.8 152.4) (xy 175.26 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7296154-9e76-4951-b0d8-283b699c5d94")
+	)
+	(hierarchical_label "FMU_SPI2_SCK_NVM"
+		(shape output)
+		(at 175.26 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e83a14b2-e576-4a4f-a361-a6a41affab0b")
+	)
+	(wire
+		(pts
+			(xy 223.52 195.58) (xy 226.06 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d32d03c-dc52-433d-bcf5-8a99cc6bbc97")
+	)
+	(hierarchical_label "FMU_UART5_TX_SOC"
+		(shape output)
+		(at 226.06 195.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "33bb4b4e-03bc-4ee8-9ba2-6c0e56e90354")
+	)
+	(wire
+		(pts
+			(xy 223.52 101.6) (xy 226.06 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c476522-aa32-4fda-bca2-577979f5e9fb")
+	)
+	(hierarchical_label "FMU_VBUS_SENSE"
+		(shape input)
+		(at 226.06 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "84fb0f0c-62e4-4c11-92ad-24feb825dcb5")
+	)
+	(wire
+		(pts
+			(xy 223.52 106.68) (xy 226.06 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f44c8f16-8dac-4660-bd25-ba2143f6b651")
+	)
+	(hierarchical_label "FMU_USB_DM"
+		(shape bidirectional)
+		(at 226.06 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f3c11d3c-c64f-44fb-800f-b0e9d9fae256")
+	)
+	(wire
+		(pts
+			(xy 177.8 101.6) (xy 175.26 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "724cd14d-1b63-42f3-8a84-251d463ec6fa")
+	)
+	(hierarchical_label "FMU_UART8_RX_GPS2"
+		(shape input)
+		(at 175.26 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "25f265f5-bbda-449d-b5e5-8c4b4947d158")
+	)
+	(wire
+		(pts
+			(xy 177.8 154.94) (xy 175.26 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cc3eec2-8b5c-4d0e-810c-ca5ca5dbf914")
+	)
+	(hierarchical_label "FMU_SPI2_CS_NVM"
+		(shape output)
+		(at 175.26 154.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ff5aafd4-4dda-4593-a614-6b2d873ccdd6")
+	)
+	(wire
+		(pts
+			(xy 177.8 144.78) (xy 175.26 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fac7484-6b4d-43b3-9e3e-537d908707b8")
+	)
+	(hierarchical_label "FMU_CAN1_RX"
+		(shape bidirectional)
+		(at 175.26 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "44011a66-23e9-4d4a-8a96-cd5e6b8682f5")
+	)
+	(wire
+		(pts
+			(xy 223.52 99.06) (xy 226.06 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38a74cac-95ba-4c37-b9aa-0fd230adb184")
+	)
+	(hierarchical_label "FMU_CH1"
+		(shape output)
+		(at 226.06 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "79773d9e-2a32-4d6c-b03c-a248dbdfa21a")
+	)
+	(wire
+		(pts
+			(xy 223.52 104.14) (xy 226.06 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45fe08ce-5726-4bbf-ab1a-e33c9341d4e2")
+	)
+	(hierarchical_label "FMU_USART1_RX_GPS1"
+		(shape input)
+		(at 226.06 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c934dbda-138e-4102-9e7d-4c08af45c9bd")
+	)
+	(wire
+		(pts
+			(xy 223.52 170.18) (xy 226.06 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84b8eefe-9263-4b0a-94cd-578100c259e5")
+	)
+	(hierarchical_label "FMU_SPI2_MISO_NVM"
+		(shape input)
+		(at 226.06 170.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cc412069-908d-43a2-bf3c-7fdf1760841a")
+	)
+	(wire
+		(pts
+			(xy 177.8 116.84) (xy 175.26 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dc8cc99-ddeb-4227-aee0-5b4d7aef11cc")
+	)
+	(hierarchical_label "FMU_SPI1_DRDY3_ICM42688"
+		(shape input)
+		(at 175.26 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8de942c8-ff70-4ceb-b117-b93a7ffd384e")
+	)
+	(wire
+		(pts
+			(xy 177.8 147.32) (xy 175.26 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3192882b-e550-42b1-bee7-90ef2486264c")
+	)
+	(hierarchical_label "FMU_CAN1_TX"
+		(shape bidirectional)
+		(at 175.26 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c5737d92-2720-4e4c-99de-531c60f44cfb")
+	)
+	(wire
+		(pts
+			(xy 223.52 187.96) (xy 226.06 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2608e1b6-8de0-458b-9737-4b6959bb4d4a")
+	)
+	(hierarchical_label "FMU_UART5_CTS_SOC"
+		(shape input)
+		(at 226.06 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0d13d3ad-47ed-4748-ae19-7fcb0e2989e0")
+	)
+	(wire
+		(pts
+			(xy 223.52 182.88) (xy 226.06 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0e3ede2-8ead-4be5-8ef0-8653b2ebdc64")
+	)
+	(hierarchical_label "FMU_USART6_RX_FROM_IO"
+		(shape input)
+		(at 226.06 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "505f6f23-4c03-483a-ab8e-aefea1a5dc14")
+	)
+	(wire
+		(pts
+			(xy 223.52 172.72) (xy 226.06 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91d17127-dce9-4d08-ab9e-77b4e44909de")
+	)
+	(hierarchical_label "FMU_SPI2_MOSI_NVM"
+		(shape output)
+		(at 226.06 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9bf3a606-ac78-4bfa-b0d8-b00b58407b86")
+	)
+	(wire
+		(pts
+			(xy 223.52 185.42) (xy 226.06 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "990e9a47-4405-4270-b664-750177d5ce34")
+	)
+	(hierarchical_label "FMU_UART5_RTS_SOC"
+		(shape output)
+		(at 226.06 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d088df50-fa33-41dd-8a63-67e8697e1ad8")
+	)
+	(wire
+		(pts
+			(xy 223.52 180.34) (xy 226.06 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0393750-f390-4499-be9a-448b94fd8ab8")
+	)
+	(hierarchical_label "FMU_USART6_TX_TO_IO"
+		(shape output)
+		(at 226.06 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "77996deb-f42a-44e8-bfba-def3c7aad642")
+	)
+	(wire
+		(pts
+			(xy 223.52 78.74) (xy 226.06 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cac55c8-1d5d-4ced-b8cf-a0c88d1d87a2")
+	)
+	(hierarchical_label "FMU_CH7"
+		(shape output)
+		(at 226.06 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d10dfd0d-5711-49f4-8edf-9274a8f33e86")
+	)
+	(wire
+		(pts
+			(xy 223.52 88.9) (xy 226.06 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9d84bd6-3dcb-410a-bea5-af49889ac314")
+	)
+	(hierarchical_label "FMU_SCALED_V5"
+		(shape output)
+		(at 226.06 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f05d2798-d2b4-4675-9e8e-dc5d1b815351")
+	)
+	(wire
+		(pts
+			(xy 223.52 175.26) (xy 226.06 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05dd0e6c-ebea-4121-b045-ebb957fdfe25")
+	)
+	(hierarchical_label "FMU_PWR1_CURRENT"
+		(shape input)
+		(at 226.06 175.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e2429c37-9fa7-42cd-89eb-cfd348f6de84")
+	)
+	(wire
+		(pts
+			(xy 223.52 127) (xy 226.06 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77807d7d-c931-42b4-b13e-a3bce4a7c8e3")
+	)
+	(hierarchical_label "FMU_VDD_3V3_SENSORS_EN"
+		(shape output)
+		(at 226.06 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5b97d33d-efa4-41c6-98e6-737697be1af2")
+	)
+	(wire
+		(pts
+			(xy 177.8 127) (xy 175.26 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8e4f315-599c-4a5a-9832-b02cd0a1bcf8")
+	)
+	(hierarchical_label "FMU_UART7_CTS_TEL1"
+		(shape input)
+		(at 175.26 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ff741dd7-177c-4095-8217-8bad8e56c2a4")
+	)
+	(wire
+		(pts
+			(xy 177.8 137.16) (xy 175.26 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "438345c5-6c05-4a2d-bc4e-abb138d98e2f")
+	)
+	(hierarchical_label "FMU_CH4"
+		(shape output)
+		(at 175.26 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "364f3542-d8b7-433a-8bda-2d314d2532e4")
+	)
+	(wire
+		(pts
+			(xy 177.8 182.88) (xy 175.26 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb0c6a29-c481-4d30-94c1-abc6acd7011f")
+	)
+	(hierarchical_label "FMU_CH6"
+		(shape output)
+		(at 175.26 182.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e5009092-e3b1-4552-a2a8-34f3b3276f75")
+	)
+	(wire
+		(pts
+			(xy 223.52 81.28) (xy 226.06 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d179fd37-b0f8-4e78-887a-97b088ca5bec")
+	)
+	(hierarchical_label "FMU_CH8"
+		(shape output)
+		(at 226.06 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1797fdb2-7fe6-4ada-ad4d-821108824da1")
+	)
+	(wire
+		(pts
+			(xy 223.52 91.44) (xy 226.06 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b55c042-631a-41ce-bd5e-02c3bb616361")
+	)
+	(hierarchical_label "FMU_SPI1_SCK_SENSOR"
+		(shape output)
+		(at 226.06 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4eda0078-88f5-41d3-9ddc-aed0d855da7c")
+	)
+	(wire
+		(pts
+			(xy 223.52 177.8) (xy 226.06 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d5f8fa3-d87a-4e38-a8bc-58ee864120ca")
+	)
+	(hierarchical_label "FMU_PWR1_VOLTAGE"
+		(shape input)
+		(at 226.06 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9e6d41f7-8433-40ed-9d0d-601cf0d87b55")
+	)
+	(wire
+		(pts
+			(xy 177.8 119.38) (xy 175.26 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ce8edfa-3b5b-4e88-9d61-7be1a4db4ff4")
+	)
+	(hierarchical_label "FMU_UART7_RX_TEL1"
+		(shape input)
+		(at 175.26 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "744daa03-a8ae-4d00-ae6c-26ebd0bb20e3")
+	)
+	(wire
+		(pts
+			(xy 177.8 129.54) (xy 175.26 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5aa6131-11e1-4903-8cdd-e09cc4eebad0")
+	)
+	(hierarchical_label "FMU_CH2"
+		(shape output)
+		(at 175.26 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1dcca5ed-cf1f-405f-ae9d-d96b552a3857")
+	)
+	(wire
+		(pts
+			(xy 177.8 139.7) (xy 175.26 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8358a423-70e2-4197-8d45-1827eb15e493")
+	)
+	(hierarchical_label "N_USB_VBUS_VALID"
+		(shape input)
+		(at 175.26 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "002f87cd-17c7-4a10-97ac-5afc0016b397")
+	)
+	(wire
+		(pts
+			(xy 177.8 180.34) (xy 175.26 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b17540e2-364a-4689-b447-cc97166f8965")
+	)
+	(hierarchical_label "FMU_CH5"
+		(shape output)
+		(at 175.26 180.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "65c3e349-5833-4648-bb83-cf65ce17b62d")
+	)
+	(wire
+		(pts
+			(xy 223.52 83.82) (xy 226.06 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e7a6905-8ff6-4f43-8ede-339924f41ced")
+	)
+	(hierarchical_label "FMU_PWR2_CURRENT"
+		(shape input)
+		(at 226.06 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7b52118a-2eaf-4fcc-b10a-0e1fc81b5429")
+	)
+	(wire
+		(pts
+			(xy 223.52 93.98) (xy 226.06 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec51f598-2018-498f-b43c-77821cf5c2e5")
+	)
+	(hierarchical_label "FMU_SPI1_MISO_SENSOR"
+		(shape input)
+		(at 226.06 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a8f43ec5-c1b5-45c8-8010-0f0755f6f0cc")
+	)
+	(wire
+		(pts
+			(xy 223.52 121.92) (xy 226.06 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe1fa870-418c-41c3-8623-350397116e5d")
+	)
+	(hierarchical_label "FMU_BUZZER"
+		(shape output)
+		(at 226.06 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bdae4ed6-712f-41b7-ad73-f75062cce5c1")
+	)
+	(wire
+		(pts
+			(xy 177.8 121.92) (xy 175.26 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b06d312-74d0-4b75-96d1-750bb8638bde")
+	)
+	(hierarchical_label "FMU_UART7_TX_TEL1"
+		(shape output)
+		(at 175.26 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8c81fc01-0780-4e10-bfb1-5dae379b44ef")
+	)
+	(wire
+		(pts
+			(xy 223.52 154.94) (xy 226.06 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b156887-4245-40d2-9594-6d2120a65f15")
+	)
+	(hierarchical_label "FMU_CAN2_TX"
+		(shape bidirectional)
+		(at 226.06 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c916c66c-422e-4676-a50d-d700df2a8bc1")
+	)
+	(wire
+		(pts
+			(xy 223.52 86.36) (xy 226.06 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8979bec4-4a4d-4956-83db-5d06396b55c5")
+	)
+	(hierarchical_label "FMU_USART2_RX_TEL3"
+		(shape input)
+		(at 226.06 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4e3d1edc-ada0-4c77-832f-101f3d61a990")
+	)
+	(wire
+		(pts
+			(xy 223.52 96.52) (xy 226.06 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f60263f9-31b3-42af-b0b6-8dbd7dd43255")
+	)
+	(hierarchical_label "FMU_SPI1_MOSI_SENSOR"
+		(shape output)
+		(at 226.06 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a90ebaa9-4d77-41a0-8e5e-43f19f7d1987")
+	)
+	(wire
+		(pts
+			(xy 223.52 124.46) (xy 226.06 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df32e293-8aae-42d6-a4e3-f0995a85ef19")
+	)
+	(hierarchical_label "FMU_PWR2_VOLTAGE"
+		(shape input)
+		(at 226.06 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b0417ab4-3c32-4a7d-9c4f-d9b2c5c7306f")
+	)
+	(wire
+		(pts
+			(xy 177.8 124.46) (xy 175.26 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5420ae2d-77c1-4d52-b138-a5b5fbe7a095")
+	)
+	(hierarchical_label "FMU_UART7_RTS_TEL1"
+		(shape output)
+		(at 175.26 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a29a14b0-6c29-470e-a3d6-6a51fd678c6e")
+	)
+	(wire
+		(pts
+			(xy 177.8 134.62) (xy 175.26 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3bdc004-16a0-438e-b5fa-f1f36446e604")
+	)
+	(hierarchical_label "FMU_CH3"
+		(shape output)
+		(at 175.26 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d887face-4835-4d82-bc55-f83bf433001b")
+	)
+	(wire
+		(pts
+			(xy 223.52 152.4) (xy 226.06 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfa96d4a-84b5-4595-b388-66c08bccf8ba")
+	)
+	(hierarchical_label "PWR2_VALID"
+		(shape input)
+		(at 226.06 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a6bcb58c-3b49-472b-83e3-83f261bbc9e2")
+	)
+	(wire
+		(pts
+			(xy 29.21 293.37) (xy 29.21 276.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28d666fd-f721-4fc0-8480-f53c226e4b75")
+	)
+	(wire
+		(pts
+			(xy 39.37 293.37) (xy 39.37 292.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "756df8d5-094f-4385-b959-81b51516e726")
+	)
+	(wire
+		(pts
+			(xy 39.37 292.1) (xy 29.21 292.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "269623b6-ad9f-4594-83b6-8fc7f2c16d45")
+	)
+	(wire
+		(pts
+			(xy 29.21 278.13) (xy 26.67 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "539b265c-41cb-4eb3-a4b4-37aed5837419")
+	)
+	(junction
+		(at 29.21 278.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fcae86e2-765a-4f15-a2c4-eb86468ae9d2")
+	)
+	(junction
+		(at 29.21 292.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f3f1a4de-a969-4d18-87d4-e44aee4d5fa4")
+	)
+	(label "FMU_VBAT"
+		(at 26.67 278.13 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "61c810ba-009b-4708-9841-0125015ebcf8")
 	)
 )

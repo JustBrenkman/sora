@@ -75,7 +75,7 @@ starting with "DEVIATION:" mark the rows above.
 
 ## Open questions
 
-1. **Parameter storage (F7).** Options: (a) FM25V02A SPI FRAM as on the FMUv6C,
+1. *(closed 2026-10-25: option (a), FM25V02A FRAM, drawn on the nvm sheet)* **Parameter storage (F7).** Options: (a) FM25V02A SPI FRAM as on the FMUv6C,
    no firmware change; (b) an SPI EEPROM on the same pins, needing a different
    PX4 MTD driver and limited by write endurance; (c) an I2C EEPROM on I2C4,
    which frees SPI2 and PD4 but shares the sensor bus.
@@ -92,10 +92,10 @@ starting with "DEVIATION:" mark the rows above.
 5. **BOOT0.** Pull-down and test pad only, or also drivable from an AM62L GPIO
    so Linux can force the ROM DFU loader if the PX4 bootloader is ever erased.
 6. *(closed)* **IMU isolation (F8).** Decided: a separate IMU board, `hardware/pinion-imu`.
-7. **VTT termination.** SPRAD06 makes VTT optional on address/control for a
+7. *(closed 2026-10-25: no VTT; VREFCA from a 1 % divider, CK/CK_n terminated to VDDQ)* **VTT termination.** SPRAD06 makes VTT optional on address/control for a
    single DDR4 package; without it VREFCA comes from a divider. Decide before
    the DDR sheet.
-8. **Wi-Fi/BT module, Ethernet connector, and PMIC rail budget.** Part choices
+8. *(parts chosen 2026-10-25: TI WL1837MOD; Pulse JK0654219NL MagJack; PMIC rail budget still open)* **Wi-Fi/BT module, Ethernet connector, and PMIC rail budget.** Part choices
    that the schematic TODO lists as "select".
 9. **Connector set.** Which Pixhawk ports are populated (TELEM1, TELEM3, GPS1,
    GPS2, I2C, CAN1, CAN2, PWM, RC) is assumed complete here; drop any that the

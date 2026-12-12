@@ -10,7 +10,7 @@
 | PD1 | 6 | RCC.OSC_OUT | fixed | IO_OSC_OUT |  |  |
 | NRST | 7 | reserved |  | IO_NRST |  | IO debug connector; FMU does not control it. |
 | VSSA | 8 | reserved |  | GND |  |  |
-| VDDA | 9 | reserved |  | FMU_VDD_3V3 |  | Through a ferrite bead. |
+| VDDA | 9 | reserved |  | IO_VDDA_3V3 |  | Analog supply, filtered from FMU_VDD_3V3 through a ferrite bead. |
 | PA0 | 10 | TIM2.CH1 | vendor(remap=0) | IO_CH1 |  |  |
 | PA1 | 11 | TIM2.CH2 | vendor(remap=0) | IO_CH2 |  |  |
 | PA2 | 12 | USART2.TX | vendor(remap=0) | FMU_USART6_RX_FROM_IO |  |  |
@@ -21,7 +21,7 @@
 | PA7 | 17 | TIM3.CH2 | vendor(remap=0) | IO_CH6 |  |  |
 | PB0 | 18 | TIM3.CH3 | vendor(remap=0) | IO_CH7 |  |  |
 | PB1 | 19 | TIM3.CH4 | vendor(remap=0) | IO_CH8 |  |  |
-| PB2 | 20 | reserved |  | GND |  | BOOT1, tied low through a resistor. |
+| PB2 | 20 | reserved |  | IO_BOOT1 |  | BOOT1, tied low through a resistor. |
 | PB10 | 21 | USART3.TX | vendor(remap=0) | IO_USART3_TX_SBUS_OUT |  |  |
 | PB11 | 22 | USART3.RX | vendor(remap=0) | IO_USART3_RX_SBUS_IN |  |  |
 | VSS_23 | 23 | reserved |  | GND |  |  |
@@ -45,7 +45,7 @@
 | PB5 | 41 | gpio_in |  | IO_SAFETY_SWITCH |  | Safety switch on the GPS1 connector; external pull-down. PX4 io-v2. |
 | PB6 | 42 |  |  |  |  |  |
 | PB7 | 43 |  |  |  |  |  |
-| BOOT0 | 44 | reserved |  | GND |  | Tied low through a resistor: PX4IO is updated over USART2 by its own bootloader. |
+| BOOT0 | 44 | reserved |  | IO_BOOT0 |  | Tied low through a resistor: PX4IO is updated over USART2 by its own bootloader. |
 | PB8 | 45 | TIM4.CH3 | vendor(remap=0) | IO_CH3 |  |  |
 | PB9 | 46 | TIM4.CH4 | vendor(remap=0) | IO_CH4 |  |  |
 | VSS_47 | 47 | reserved |  | GND |  |  |
